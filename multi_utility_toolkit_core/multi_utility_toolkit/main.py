@@ -1,12 +1,3 @@
-"""
-Multi-Utility Toolkit - menu-driven entry point.
-
-Run with:  python main.py
-
-Reusable logic lives in the `toolkit` package; this file only contains the
-user interface. The __name__ / __main__ check at the bottom makes sure the
-menu starts only when the script is run directly, not when it is imported.
-"""
 
 from toolkit import (
     datetime_utils as dtu,
